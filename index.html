@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FileFusion Pro: Instantly Merge Project Files</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="hero-section">
+        <div class="container">
+            <h1 class="logo">FileFusion Pro</h1>
+            
+            <div class="hero-content">
+                <h2>Instantly Merge Project Files into One Master Document</h2>
+                <p>Stop digging through directories. Consolidate notes, logs, configs, and code snippets by file type, effortlessly.</p>
+
+                <a href="https://github.com/sawantrahul145/FileFusionPro/archive/refs/heads/main.zip" class="cta-button">
+                    Download FileFusion Pro Source (ZIP)
+                </a>
+                <p class="small-text">Includes source code and required files. Free to Use.</p>
+            </div>
+
+            <img src="/ui.png" alt="FileFusion Pro Application Interface" class="app-screenshot">
+        </div>
+    </header>
+
+    <main>
+        <section class="how-it-works">
+            <div class="container">
+                <h3>How It Works: Streamline Your Workflow in Seconds</h3>
+                <div class="steps-grid">
+                    <div class="step">
+                        <span class="icon">📁</span>
+                        <h4>1. Select Project Folder</h4>
+                        <p>Point FileFusion Pro to your main project directory containing all the files.</p>
+                    </div>
+                    <div class="step">
+                        <span class="icon">✅</span>
+                        <h4>2. Choose File Types</h4>
+                        <p>Tick the exact extensions you need to combine (e.g., .log, .py, .json) and ignore the rest.</p>
+                    </div>
+                    <div class="step">
+                        <span class="icon">📄</span>
+                        <h4>3. Combine & Export</h4>
+                        <p>Instantly generate a clean, aggregated output file ready for viewing, searching, or sharing.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section class="benefits-section">
+            <div class="container">
+                <h3>Why FileFusion Pro is Essential</h3>
+                <div class="benefits-grid">
+                    <div class="benefit-card">
+                        <h4>Stop the Context Switching</h4>
+                        <p>No more opening dozens of files across a project. Get all your configuration or code in one scrollable, searchable document.</p>
+                    </div>
+                    <div class="benefit-card">
+                        <h4>100% Local & Secure</h4>
+                        <p>Your files never leave your computer. All processing is done instantly and securely on your machine, with zero internet transfer.</p>
+                    </div>
+                    <div class="benefit-card">
+                        <h4>Designed for Comfort</h4>
+                        <p>Includes a clean, optional **Dark Mode** toggle built directly into the UI for comfortable, eye-friendly analysis during late-night sessions.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="final-cta">
+            <div class="container">
+                <h3>Ready to Stop Digging?</h3>
+                <a href="https://github.com/sawantrahul145/FileFusionPro/archive/refs/heads/main.zip" class="cta-button primary">
+                    Download FileFusion Pro Now
+                </a>
+                <p class="small-text">Includes source code and required files.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 FileFusion Pro. All rights reserved.</p>
+            
+        </div>
+    </footer>
+<script>
+// Scroll animation for elements
+const observerOptions = {
+    threshold: 0.1,
+    rootMargin: '0px 0px -50px 0px'
+};
+
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add('in-view');
+        }
+    });
+}, observerOptions);
+
+// Observe all steps and benefit cards
+document.addEventListener('DOMContentLoaded', () => {
+    const animatedElements = document.querySelectorAll('.step, .benefit-card');
+    animatedElements.forEach(el => observer.observe(el));
+    
+    // Add loading animation to hero elements
+    const heroElements = document.querySelectorAll('.hero-content, .app-screenshot');
+    heroElements.forEach((el, index) => {
+        el.style.animationDelay = `${index * 0.2}s`;
+    });
+});
+</script>
+</body>
+</html>
